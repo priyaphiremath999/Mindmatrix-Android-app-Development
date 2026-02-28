@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Artspace" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/BusinessCard" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/DiceRoller" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/HappyBirthday" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Lemonade" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/PriyankaFirstApp" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/TipCalculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/TipTime" vcs="Git" />
+  </component>
+</project>
